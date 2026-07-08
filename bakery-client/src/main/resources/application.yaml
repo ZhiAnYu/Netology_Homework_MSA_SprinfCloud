@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: bakery-client
+  config:
+    import: "configserver:http://localhost:8888"
